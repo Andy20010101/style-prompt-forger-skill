@@ -51,7 +51,7 @@ cp -R style-prompt-forger-skill ~/.codex/skills/style-prompt-forger
 
 ![ATRI style original anime poster](examples/atri-style-original-anime-poster.png)
 
-参考原图来源：用户在会话中提供的 Quark 分享目录 `ATRI海报`，链接 `https://pan.quark.cn/s/43a087ec9342?pwd=uqtn`，图中版权标识为 `©ATRI ANIME PROJECT`。该图仅作为风格分析案例的参考输入；生成图使用原创主体，不保留原图角色、片名、logo 或可读版权文字。
+参考原图来源：Bilibili 视频 `基于image2的ATRI系列海报~`，UP 主 `汤沐黎Eather`，链接 https://www.bilibili.com/video/BV1hoouBsE5B/，发布时间 `2026-04-24 01:29:36 +0800`。图中版权标识为 `©ATRI ANIME PROJECT`。该图仅作为风格分析案例的参考输入；生成图使用原创主体，不保留原图角色、片名、logo 或可读版权文字。
 
 当时的用户输入可以写成：
 
@@ -90,7 +90,7 @@ Gemini 会先输出类似这样的焚诀：
 
 ## 来源参考
 
-本 skill 的思路参考了 Bilibili 视频：
+本 skill 的工作流思路参考了 Bilibili 视频：
 
 - 标题：`GPT焚决？给你反推焚决的焚决！基于 Gemini + GPT 的提取风格+生图的生图流程`
 - 作者：`咲凌_Arisa`
